@@ -1,0 +1,1 @@
+import{t}from"./crypto-DY_4-6Nf.js";function e(e,n){let r=t(`sha256`).update(`${e}:${n}`).digest(`hex`);return`${r.slice(0,8)}-${r.slice(8,12)}-4${r.slice(13,16)}-8${r.slice(17,20)}-${r.slice(20,32)}`}export{e as t};

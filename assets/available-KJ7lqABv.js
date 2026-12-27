@@ -1,0 +1,1 @@
+function e(e,t){let n={};for(let{subjectId:r,topicId:i,difficulty:a}of e){let e=e=>{for(let t of[e,`${e}#${a}`])n[t]=(n[t]??0)+1};if(e(r),!i)continue;e(`${r}|${i}`);let o=t.find(e=>e.id===i)?.parentId;o&&e(`${r}|${o}`)}return n}export{e as t};
