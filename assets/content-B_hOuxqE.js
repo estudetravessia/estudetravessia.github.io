@@ -1,0 +1,1 @@
+import{$n as e,Yn as t,Zn as n}from"./index-Bkr_W6wZ.js";var r=(e,t)=>t?`${e}|${t}`:e,i=r=>n().transform(e=>{let[t,n]=e.split(`|`);return{subjectId:t,topicId:n??null}}).pipe(t({subjectId:e(r),topicId:e(`Item inválido. Atualize a página.`).nullable()},r));export{r as n,i as t};

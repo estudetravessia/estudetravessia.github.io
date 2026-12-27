@@ -1,1 +1,0 @@
-import{Vn as e,tr as t}from"./index-B1vn1OWq.js";function n(n){return t(e,n)}export{n as t};

@@ -1,1 +1,0 @@
-import{pr as e,ur as t}from"./index-CawWy0eZ.js";var n=e();function r({to:e=``,subjectId:r,topicId:i,materialId:a,children:o,className:s=`button-quiet`}){let c=new URLSearchParams({materia:r,...i&&{assunto:i},...a&&{material:a}});return n.jsx(t,{href:`/tutor${e&&`/${e}`}?${c}`,className:`button ${s}`,children:o})}export{r as t};

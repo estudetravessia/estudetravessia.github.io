@@ -1,1 +1,0 @@
-import{pr as e}from"./index-DxhcNEvB.js";var t=e();function n({label:e,color:n}){return t.jsxs(`span`,{className:`inline-flex min-w-0 items-center gap-1.5`,children:[t.jsx(`span`,{"aria-hidden":!0,className:`size-2.5 shrink-0 rounded-full`,style:{background:n}}),t.jsx(`span`,{className:`min-w-0 wrap-anywhere`,children:e})]})}export{n as t};

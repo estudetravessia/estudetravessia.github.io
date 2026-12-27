@@ -1,1 +1,0 @@
-import{t}from"./prompt-page-D7ujm9r6.js";import{pr as e}from"./index-B1vn1OWq.js";var n=e(),r={title:`Perguntas rápidas`};function i({searchParams:e}){return n.jsx(t,{mode:`quick`,searchParams:e})}export{i as default,r as metadata};

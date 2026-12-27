@@ -1,1 +1,0 @@
-import{pr as e}from"./index-CawWy0eZ.js";var t=e();function n({children:e,...n}){return t.jsxs(`label`,{className:`flex min-h-11 cursor-pointer items-center gap-3`,children:[t.jsx(`input`,{type:`checkbox`,...n,className:`size-5 shrink-0 accent-sign`}),t.jsx(`span`,{children:e})]})}export{n as t};

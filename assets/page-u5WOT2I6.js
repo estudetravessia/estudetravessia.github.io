@@ -1,0 +1,1 @@
+import{t}from"./prompt-page-BW4xd_GL.js";import{pr as e}from"./index-Bkr_W6wZ.js";var n=e(),r={title:`Prova oral`};function i({searchParams:e}){return n.jsx(t,{mode:`oral`,searchParams:e})}export{i as default,r as metadata};
