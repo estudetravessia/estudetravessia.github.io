@@ -1,0 +1,1 @@
+import{$n as e,ar as t,v as n}from"./index-B1vn1OWq.js";import{a}from"./service-BXy4qJ10.js";async function i(i){let{id:r}=await i,{db:o,student:s}=await n();return{db:o,student:s,material:(e().safeParse(r).success?await a(o,s.id,r):void 0)??t()}}export{i as t};

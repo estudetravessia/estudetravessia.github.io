@@ -1,0 +1,1 @@
+import{c as e,s as t}from"./service-CI2r3U8H.js";async function n(n,r){let[i,a]=await Promise.all([t(n,r),e(n,r)]);return i.filter(e=>!e.archivedAt).map(({id:e,name:t})=>({id:e,name:t,topics:a.filter(t=>t.subjectId===e&&!t.parentId).flatMap(e=>[{id:e.id,label:e.title},...a.filter(t=>t.parentId===e.id).map(t=>({id:t.id,label:`${e.title} › ${t.title}`}))])}))}export{n as t};
