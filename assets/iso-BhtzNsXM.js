@@ -1,0 +1,1 @@
+import{Bn as e,nr as t}from"./index-CawWy0eZ.js";function n(n){return t(e,n)}export{n as t};
